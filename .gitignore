@@ -1,0 +1,19 @@
+
+.pio/
+.vscode/
+.settings/
+Debug/
+Release/
+*.elf
+*.hex
+*.bin
+*.o
+*.map
+*.bak
+*.pdsprj.*
+__pycache__/
+/Project Backups/
+/.cproject
+/.mxproject
+/.project
+/*.html
