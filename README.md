@@ -68,7 +68,7 @@ Proteus 시뮬레이션에서는 빌드 후 생성된 firmware.elf를 MCU의 Pro
 
 ## 시연 영상
 
-YouTube 링크 추가 예정
+https://youtu.be/eWnNZ3uvnxQ
 
 ## 참고자료 및 기반 예제
 
